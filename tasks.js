@@ -21,7 +21,7 @@ const regions = {
 };
 const ids=['A1','A2','A3','A4','A5','B1','B2','B3','C1','C2'];
 const tiers={A:'Foundational',B:'Extended',C:'Compositional'};
-const agentNames=['ASPIRE','RATs','EmbodiedEvo','RPent','R²SI'];
+const agentNames=['ASPIRE','EmbodiedEvo','RPent','R²SI'];
 const criteria={
   Supermarket:[
     'Grasp the designated drink, clear the cabinet front and maintain the hold. Product protection contributes separately to progress.',
