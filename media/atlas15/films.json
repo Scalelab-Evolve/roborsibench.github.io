@@ -1,0 +1,122 @@
+{
+  "Kitchen|A1": {
+    "kind": "EmbodiedEvo successful replay",
+    "video": "media/atlas15/Kitchen-A1.mp4"
+  },
+  "Kitchen|A2": {
+    "kind": "Expert rollout",
+    "video": "media/atlas15/Kitchen-A2.mp4"
+  },
+  "Kitchen|A3": {
+    "kind": "EmbodiedEvo successful replay",
+    "video": "media/atlas15/Kitchen-A3.mp4"
+  },
+  "Kitchen|A4": {
+    "kind": "EmbodiedEvo successful replay",
+    "video": "media/atlas15/Kitchen-A4.mp4"
+  },
+  "Kitchen|A5": {
+    "kind": "EmbodiedEvo successful replay",
+    "video": "media/atlas15/Kitchen-A5.mp4"
+  },
+  "Kitchen|B1": {
+    "kind": "EmbodiedEvo successful replay",
+    "video": "media/atlas15/Kitchen-B1.mp4"
+  },
+  "Kitchen|B2": {
+    "kind": "EmbodiedEvo successful replay",
+    "video": "media/atlas15/Kitchen-B2.mp4"
+  },
+  "Kitchen|B3": {
+    "kind": "Edited replay · spill corrected",
+    "video": "media/atlas15/Kitchen-B3.mp4"
+  },
+  "Kitchen|C1": {
+    "kind": "Segmented demo · unscored",
+    "video": "media/atlas15/Kitchen-C1.mp4"
+  },
+  "Kitchen|C2": {
+    "kind": "EmbodiedEvo successful replay",
+    "video": "media/atlas15/Kitchen-C2.mp4"
+  },
+  "Biological Laboratory|A1": {
+    "kind": "Expert rollout",
+    "video": "media/atlas15/Laboratory-A1.mp4"
+  },
+  "Biological Laboratory|A2": {
+    "kind": "Expert rollout",
+    "video": "media/atlas15/Laboratory-A2.mp4"
+  },
+  "Biological Laboratory|A3": {
+    "kind": "Expert rollout",
+    "video": "media/atlas15/Laboratory-A3.mp4"
+  },
+  "Biological Laboratory|A4": {
+    "kind": "Expert rollout",
+    "video": "media/atlas15/Laboratory-A4.mp4"
+  },
+  "Biological Laboratory|A5": {
+    "kind": "Expert rollout",
+    "video": "media/atlas15/Laboratory-A5.mp4"
+  },
+  "Biological Laboratory|B1": {
+    "kind": "Expert rollout",
+    "video": "media/atlas15/Laboratory-B1.mp4"
+  },
+  "Biological Laboratory|B2": {
+    "kind": "Expert rollout",
+    "video": "media/atlas15/Laboratory-B2.mp4"
+  },
+  "Biological Laboratory|B3": {
+    "kind": "Expert rollout",
+    "video": "media/atlas15/Laboratory-B3.mp4"
+  },
+  "Biological Laboratory|C1": {
+    "kind": "Assisted demo · 60/100, unsuccessful",
+    "video": "media/atlas15/Laboratory-C1.mp4"
+  },
+  "Biological Laboratory|C2": {
+    "kind": "Assisted demo · segmented",
+    "video": "media/atlas15/Laboratory-C2.mp4"
+  },
+  "Supermarket|A1": {
+    "kind": "Expert replay",
+    "video": "media/atlas15/Supermarket-A1.mp4"
+  },
+  "Supermarket|A2": {
+    "kind": "Expert replay",
+    "video": "media/atlas15/Supermarket-A2.mp4"
+  },
+  "Supermarket|A3": {
+    "kind": "Aspire successful replay",
+    "video": "media/atlas15/Supermarket-A3.mp4"
+  },
+  "Supermarket|A4": {
+    "kind": "Expert rollout",
+    "video": "media/atlas15/Supermarket-A4.mp4"
+  },
+  "Supermarket|A5": {
+    "kind": "Expert replay",
+    "video": "media/atlas15/Supermarket-A5.mp4"
+  },
+  "Supermarket|B1": {
+    "kind": "Expert rollout",
+    "video": "media/atlas15/Supermarket-B1.mp4"
+  },
+  "Supermarket|B2": {
+    "kind": "Expert replay",
+    "video": "media/atlas15/Supermarket-B2.mp4"
+  },
+  "Supermarket|B3": {
+    "kind": "Expert replay · extra scan",
+    "video": "media/atlas15/Supermarket-B3.mp4"
+  },
+  "Supermarket|C1": {
+    "kind": "Expert rollout",
+    "video": "media/atlas15/Supermarket-C1.mp4"
+  },
+  "Supermarket|C2": {
+    "kind": "Expert continuation · freezer open",
+    "video": "media/atlas15/Supermarket-C2.mp4"
+  }
+}
